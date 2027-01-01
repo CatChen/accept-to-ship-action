@@ -1,6 +1,6 @@
+/* eslint-disable */
 import type { DocumentTypeDecoration } from '@graphql-typed-document-node/core';
 
-/* eslint-disable */
 /** Internal type. DO NOT USE DIRECTLY. */
 type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
 /** Internal type. DO NOT USE DIRECTLY. */
@@ -9,7 +9,6 @@ export type Incremental<T> =
   | {
       [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never;
     };
-
 /** Represents available types of methods to use when merging a pull request. */
 export type PullRequestMergeMethod =
   /** Add all commits from the head branch to the base branch with a merge commit. */
